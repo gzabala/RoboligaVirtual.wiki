@@ -2,7 +2,7 @@
 
 Algunos links importantes:
 
-**Lista de correo de Roboliga Virtual:**
+**Lista de correo de Roboliga Virtual:** [https://groups.google.com/d/forum/roboliga-virtual](https://groups.google.com/d/forum/roboliga-virtual)
 
 **Wiki Erebus:** [https://github.com/Shadow149/RescueMaze/wiki](https://github.com/Shadow149/RescueMaze/wiki)
 
