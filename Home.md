@@ -1,0 +1,14 @@
+# Bienvenidos al Wiki de Roboliga!!!
+
+Algunos links importantes:
+
+**Lista de correo de Roboliga Virtual:**
+
+**Wiki Erebus:** [https://github.com/Shadow149/RescueMaze/wiki](https://github.com/Shadow149/RescueMaze/wiki)
+
+**Discord:** [https://discord.com/invite/6FJxZxk](https://discord.com/invite/6FJxZxk)
+
+**Foro RCJ:** [https://junior.forum.robocup.org/](https://junior.forum.robocup.org/)
+Importante estar allí porque se mandarán las correcciones de los reglamentos por ese medio
+
+**Página web:** [https://rescue.rcj.cloud/index.html](https://rescue.rcj.cloud/index.html)
