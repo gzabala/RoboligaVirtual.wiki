@@ -12,3 +12,5 @@ Algunos links importantes:
 Importante estar allí porque se mandarán las correcciones de los reglamentos por ese medio
 
 **Página web:** [https://rescue.rcj.cloud/index.html](https://rescue.rcj.cloud/index.html)
+
+**Versiones de Webots:** [https://github.com/cyberbotics/webots/releases](https://github.com/cyberbotics/webots/releases)
