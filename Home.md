@@ -1,18 +1,5 @@
 # Bienvenidos al Wiki de Roboliga!!!
 
-Algunos links importantes:
+Hemos creado una página para cada competencia: Sumo y Rescate. Para saber las novedades de cada uno, deben dirigirse allí!
+Acá pondremos las cosas que son comunes.
 
-**ANUNCIO DE COMPETENCIA DE DEMOSTRACION DE SEPTIEMBRE:** [https://junior.forum.robocup.org/t/call-for-participation-rescue-simulation-demonstration-competition/1619](https://junior.forum.robocup.org/t/call-for-participation-rescue-simulation-demonstration-competition/1619)
-
-**Lista de correo de Roboliga Virtual:** [https://groups.google.com/d/forum/roboliga-virtual](https://groups.google.com/d/forum/roboliga-virtual)
-
-**Wiki Erebus:** [https://github.com/Shadow149/RescueMaze/wiki](https://github.com/Shadow149/RescueMaze/wiki)
-
-**Discord:** [https://discord.com/invite/6FJxZxk](https://discord.com/invite/6FJxZxk)
-
-**Foro RCJ:** [https://junior.forum.robocup.org/](https://junior.forum.robocup.org/)
-Importante estar allí porque se mandarán las correcciones de los reglamentos por ese medio
-
-**Página web:** [https://rescue.rcj.cloud/index.html](https://rescue.rcj.cloud/index.html)
-
-**Versiones de Webots:** [https://github.com/cyberbotics/webots/releases](https://github.com/cyberbotics/webots/releases)
