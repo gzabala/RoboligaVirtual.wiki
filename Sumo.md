@@ -23,6 +23,7 @@ getVD()
 Devuelve la velocidad de la rueda derecha
 
 **Espera**
+
 esperar(_segundos_)
 Mantiene el estado del robot actual los segundos pasados como parámetros
 
@@ -30,6 +31,7 @@ tiempoActual()
 Devuelve el tiempo presente del robot
 
 **Sensores**
+
 getColorPiso()
 Devuelve el valor del color del piso con un número entre 0 (más oscuro) y 100 (más brillante)
         
