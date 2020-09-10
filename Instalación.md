@@ -4,3 +4,32 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 1. Instalar [Webots R2020a revision 1](https://github.com/cyberbotics/webots/releases/tag/R2020a-rev1)
 2. Instalar [Python 3.7](https://www.python.org/downloads/release/python-377/) o Python 3.8 en Linux.
 3. Descargar el [ambiente de simulación](https://github.com/gzabala/RoboligaVirtual/releases/latest) correspondiente a la competencia a la que desea participar.
+
+
+## Rescate:
+
+1. En el menú principal de Webots hacer click en `Archivo -> Abrir mundo...`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/menu.png)
+
+2. En la ventana emergente buscar el archivo `SampleWorld.wbt` que se encuentra en la carpeta `worlds`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/rescate.open_dialog.png)
+
+3. Una vez abierto, el simulador debería mostrar una imagen como la que se ve a continuación:
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/rescate.png)
+
+## Sumo
+
+1. En el menú principal de Webots hacer click en `Archivo -> Abrir mundo...`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/menu.png)
+
+2. En la ventana emergente buscar el archivo `sumov1.wbt` que se encuentra en la carpeta `worlds`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo.open_dialog.png)
+
+3. Una vez abierto, el simulador debería mostrar una imagen como la que se ve a continuación
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo.png)
