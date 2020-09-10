@@ -33,3 +33,14 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 3. Una vez abierto, el simulador debería mostrar una imagen como la que se ve a continuación
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo.png)
+
+## Editor de bloques para Sumo
+
+1. Ejecutar `webots-blockly-v0.4.exe` y hacer click en el botón `Abrir...`
+2. En la ventana emergente buscar algún programa de ejemplo para sumo, por ejemplo `microbot.py` que se encuentra en la carpeta `ejemplos`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots-blockly.open_dialog.png)
+
+3. Una vez abierto, el editor debería mostrar una imagen como la que se ve a continuación
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots-blockly.png)
