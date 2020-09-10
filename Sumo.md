@@ -1,4 +1,4 @@
-# Documentación sobre la clase Robot
+# Documentación sobre la clase RobotRL
 
 **Creación de un objeto robot**
 variable=RobotRL()
