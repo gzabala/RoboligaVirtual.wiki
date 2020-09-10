@@ -1,4 +1,4 @@
-Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots y el lenguaje de programación Python 3.7.
+Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots y el lenguaje de programación Python en su versión 3.7.
 
 ## Instrucciones:
 1. Instalar [Webots R2020a revision 1](https://github.com/cyberbotics/webots/releases/tag/R2020a-rev1)
