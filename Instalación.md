@@ -47,6 +47,6 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots-blockly.open_dialog.png)
 
-3. Una vez abierto, el editor debería mostrar una imagen como la que se ve a continuación. A partir de ahora todos los cambios que se realicen al programa de bloques provocará que se genere el código python correspondiente y se actualice el archivo de forma automática.
+3. Una vez abierto, el editor debería mostrar una imagen como la que se ve a continuación. A partir de ahora, cualquier modificación del programa de bloques provocará que se genere el código python correspondiente y se actualice el archivo de forma automática.
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots-blockly.png)
