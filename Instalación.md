@@ -40,6 +40,18 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo.png)
 
+### Para mostrar el panel del supervisor
+
+El panel de la izquierda que permite cargar los controladores es el panel del supervisor. En caso de que no se muestre por defecto o se cierre accidentalmente, se puede volver a mostrar siguiendo los siguientes pasos:
+
+1. Hacer click en el botón que muestra el árbol de objetos de la escena.
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/show_side_bar.png)
+
+2. Hacer click derecho en el elemento `DEF MAINSUPERVISOR Robot` y elegir `Mostrar Ventana de robot`
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/show_robot_window.png)
+
 ## Editor de bloques para Sumo
 
 1. Ejecutar `webots-blockly-v0.4.exe` y hacer click en el botón `Abrir...`
