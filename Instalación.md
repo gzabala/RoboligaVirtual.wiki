@@ -54,7 +54,7 @@ El panel de la izquierda que permite cargar los controladores es el panel del su
 
 ## Editor de bloques para Sumo
 
-1. Ejecutar `webots-blockly-v0.4.exe` y hacer click en el botón `Abrir...`
+1. Ejecutar `webots-blockly.exe` y hacer click en el botón `Abrir...`
 2. En la ventana emergente buscar algún programa de ejemplo para sumo, por ejemplo `microbot.py` que se encuentra en la carpeta `ejemplos`
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots-blockly.open_dialog.png)
