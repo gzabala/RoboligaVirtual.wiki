@@ -1,51 +1,73 @@
 # Documentación sobre la clase RobotRL
 
-**Creación de un objeto robot**
-variable=RobotRL()
+## Creación de un objeto robot
 
-### Métodos
-**Velocidad de las ruedas**
-Las velocidades se definen con un valor entre -100(máxima velocidad para atrás) y 100(máxima velocidad para adelante)
+```python
+robot = RobotRL()
+```
 
-setVel(_velRI_, _velRD_)
-Define la velocidad de las dos ruedas
+## Métodos
 
-setVI(_velRI_)
-Define la velocidad de la rueda izquierda
+### Velocidad de las ruedas
 
-setVD(_velRD_)
-Define la velocidad de la rueda derecha
+Las velocidades se definen con un valor entre -100 (máxima velocidad para atrás) y 100 (máxima velocidad para adelante)
 
-getVI()
-Devuelve la velocidad de la rueda izquierda
+```python
+# Establecer la velocidad de las dos ruedas
+velRI = 50 # Velocidad de rueda izquierda
+velRD = 50 # Velocidad de rueda derecha
+robot.setVel(velRI, velRD)
 
-getVD()
-Devuelve la velocidad de la rueda derecha
+# Establecer la velocidad de la rueda izquierda
+robot.setVI(75)
 
-**Espera**
+# Establecer la velocidad de la rueda derecha
+robot.setVD(-75)
 
-esperar(_segundos_)
-Mantiene el estado del robot actual los segundos pasados como parámetros
+# Obtener la velocidad actual de la rueda izquierda
+velRI = robot.getVI()
 
-tiempoActual()
-Devuelve el tiempo presente del robot
+# Obtener la velocidad actual de la rueda derecha
+velRD = robot.getVD()
+```
+### Espera
 
-**Sensores**
+```python
+# Esperar un tiempo determinado (se mantiene el estado actual del robot durante el tiempo especificado)
+segundos = 5
+robot.esperar(segundos)
 
-getColorPiso()
-Devuelve el valor del color del piso con un número entre 0 (más oscuro) y 100 (más brillante)
+# Obtener el tiempo presente del robot
+t = robot.tiempoActual()
+```
+
+### Sensores
+
+```python
+# Obtener el valor de brillo del piso. Valor entre 0 (más oscuro) y 100 (más brillante)
+brillo_piso = robot.getColorPiso()
         
-getDI()
-Devuelve la distancia detectada por el sensor de distancia izquierdo. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+# Obtener el color del piso en los tres canales RGB
+rojo, verde, azul = robot.getColorPisoRGB()
 
-getDD()
-Devuelve la distancia detectada por el sensor de distancia derecho. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+# Obtener la distancia detectada por el sensor de distancia izquierdo. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+di = robot.getDI()
 
-getBI()
-Devuelve True si el bumper izquierdo está presionado, y False si no lo está.
+# Obtener la distancia detectada por el sensor de distancia derecho. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+dd = robot.getDD()
 
-getBD()
-Devuelve True si el bumper derecho está presionado, y False si no lo está.
+# Chequear si el bumper izquierdo está presionado. Devuelve True si está presionado, False si no lo está.
+bi = robot.getBI()
 
-step()
-Finaliza el ciclo de ejeución de ese paso y devuelve el control al simulador (ya definí lo que quería con el robot, le paso el control al simulador)
+# Chequear si el bumper derecho está presionado. Devuelve True si está presionado, False si no lo está.
+bd = robot.getBD()
+```
+
+### Otros
+
+```python
+# Finalizar el ciclo de ejecución de este paso y devolver el control al simulador
+# (ya definí lo que quería con el robot, le paso el control al simulador)
+robot.step()
+
+```
