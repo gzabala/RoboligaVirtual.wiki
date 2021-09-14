@@ -11,6 +11,9 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 2. Instalar [Python 3.7](https://www.python.org/downloads/release/python-377/) o Python 3.8 en Linux.
 3. Descargar el [ambiente de simulación](https://github.com/gzabala/RoboligaVirtual/releases/latest) correspondiente a la competencia a la que desea participar.
 
+**IMPORTANTE**: Configurar Webots con las siguientes opciones gráficas que se encuentran en el menú Herramientas / Preferencias / OpenGL:
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/webots_opengl.png)
 
 ## Rescate:
 
