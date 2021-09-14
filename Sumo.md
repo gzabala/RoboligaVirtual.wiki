@@ -80,3 +80,13 @@ bd = robot.getBD()
 robot.step()
 
 ```
+
+# Personalización del robot
+
+Para personalizar el robot se usará la página web [https://virtual.roboliga.ar/personalizador/](https://virtual.roboliga.ar/personalizador/). Allí se encontrarán una herramienta que les permitirá modificar la posición y rotación de los sensores de distancia y de color. 
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/personalizador.png)
+
+Luego de realizar las modificaciones deberán exportar los resultados en un archivo `.json` que podrán cargar en el simulador haciendo click en el botón `Robot base`.
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/load_proto.png)
