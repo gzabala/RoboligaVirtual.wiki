@@ -1,6 +1,6 @@
 Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots versión R2021a y el lenguaje de programación Python (en su versión 3.7 si usa MacOS o Windows, o 3.8 si usa Linux).
 
-### Índice
+**Índice**
 * [Instrucciones generales](#instrucciones-generales)
 * [Rescate](#rescate)
 * [Sumo](#sumo)
