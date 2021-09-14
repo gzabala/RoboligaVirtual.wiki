@@ -1,3 +1,7 @@
+### Índice
+* [Documentación sobre la clase RobotRL](#documentación-sobre-la-clase-robotrl)
+* [Personalización del robot](#personalización-del-robot)
+
 # Documentación sobre la clase RobotRL
 
 La clase RobotRL viene incluida dentro del ambiente de Sumo en el archivo `RobotRL.py` y nos facilita el control del robot dentro de la simulación.
