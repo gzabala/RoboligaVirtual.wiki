@@ -50,16 +50,20 @@ brillo_piso = robot.getColorPiso()
 # Obtener el color del piso en los tres canales RGB
 rojo, verde, azul = robot.getColorPisoRGB()
 
-# Obtener la distancia detectada por el sensor de distancia izquierdo. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+# Obtener la distancia detectada por el sensor de distancia izquierdo.
+# Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
 di = robot.getDI()
 
-# Obtener la distancia detectada por el sensor de distancia derecho. Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
+# Obtener la distancia detectada por el sensor de distancia derecho.
+# Valor entre 0 y 100 (si no hay nada delante, devuelve 100)
 dd = robot.getDD()
 
-# Chequear si el bumper izquierdo está presionado. Devuelve True si está presionado, False si no lo está.
+# Chequear si el bumper izquierdo está presionado.
+# Devuelve True si está presionado, False si no lo está.
 bi = robot.getBI()
 
-# Chequear si el bumper derecho está presionado. Devuelve True si está presionado, False si no lo está.
+# Chequear si el bumper derecho está presionado.
+# Devuelve True si está presionado, False si no lo está.
 bd = robot.getBD()
 ```
 
