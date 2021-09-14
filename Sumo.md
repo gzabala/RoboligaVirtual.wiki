@@ -1,8 +1,13 @@
 # Documentación sobre la clase RobotRL
 
+La clase RobotRL viene incluida dentro del ambiente de Sumo en el archivo `RobotRL.py` y nos facilita el control del robot dentro de la simulación.
+
+**IMPORTANTE**: Esta clase no debe ser modificada, de lo contrario el controlador no funcionará correctamente durante la competencia. Si se desea extender esta clase con nueva funcionalidad recomendamos desarrollar otra clase y hacer que ésta herede de RobotRL.
+
 ## Creación de un objeto robot
 
 ```python
+# Crear un objeto RobotRL y asignarlo a la variable "robot"
 robot = RobotRL()
 ```
 
