@@ -1,4 +1,4 @@
-### Índice
+**Índice**
 * [Personalización del robot](#personalización-del-robot)
 * [Documentación sobre la clase RobotRL](#documentación-sobre-la-clase-robotrl)
 
