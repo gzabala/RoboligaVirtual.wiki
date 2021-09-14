@@ -4,7 +4,7 @@
 
 # Personalización del robot
 
-Para personalizar el robot se usará la página web [https://virtual.roboliga.ar/personalizador/](https://virtual.roboliga.ar/personalizador/). Allí se encontrarán una herramienta que les permitirá modificar la posición y rotación de los sensores de distancia y de color. 
+Para personalizar el robot se usará la página web [https://virtual.roboliga.ar/personalizador/](https://virtual.roboliga.ar/personalizador/). Allí encontrarán una herramienta que les permitirá modificar la posición y rotación de los sensores de distancia y de color. 
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/personalizador.png)
 
