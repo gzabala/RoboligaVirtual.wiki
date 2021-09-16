@@ -1,6 +1,18 @@
 **Índice**
+* [Tutoriales](#tutoriales)
 * [Personalización del robot](#personalización-del-robot)
 * [Documentación sobre la clase RobotRL](#documentación-sobre-la-clase-robotrl)
+
+# Tutoriales
+
+## Videos
+
+**IMPORTANTE:** Los siguientes videos fueron grabados usando una versión anterior del ambiente de simulación y aunque algunos detalles de la interfaz fueron modificados, casi todas las indicaciones sirven para la versión actual.
+
+1. [Preparando la cancha: Tutorial de instalación del software para jugar a Sumo Robótico](https://youtu.be/obUdufNzvwo)
+2. [Saliendo al ruedo: manejo del entorno de Sumo Robótico Virtual](https://youtu.be/Kk184zrsZRg)
+3. [¡A toda marcha!: nos lanzamos a programar nuestro robot](https://youtu.be/pzBKrO1nmA8)
+4. [Programación de Sumo Virtual con bloques](https://youtu.be/nmAYXZ3-Uag)
 
 # Personalización del robot
 
