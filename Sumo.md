@@ -13,7 +13,7 @@ Una vez abierto el ambiente de simulación de Sumo deberíamos ver una imagen co
 
 El panel de la izquierda, llamado "Control de la Simulación", nos permite cargar tanto los controladores como las estructuras de los robots, así como también iniciar, pausar, y detener la simulación.
 
-**IMPORTANTE:** Si el panel de "Control de la simulación" no se muestra automáticamente igual podemos abrirlo manualmente siguiendo las instrucciones que se encuentran aquí: [Para mostrar el panel del supervisor](https://github.com/gzabala/RoboligaVirtual/wiki/Instalaci%C3%B3n#para-mostrar-el-panel-del-supervisor).
+> **IMPORTANTE:** Si el panel de "Control de la simulación" no se muestra automáticamente igual podemos abrirlo manualmente siguiendo las instrucciones que se encuentran aquí: [Para mostrar el panel del supervisor](https://github.com/gzabala/RoboligaVirtual/wiki/Instalaci%C3%B3n#para-mostrar-el-panel-del-supervisor).
 
 En el panel de "Control de la simulación" podemos observar bajo los títulos "Robot Verde" y "Robot Rojo" los controladores y estructuras cargados para cada robot.
 
