@@ -27,9 +27,9 @@ Una vez cargados los controladores, el panel de supervisor nos mostrará los bot
 
 ![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo_play.png)
 
-Ahora podemos iniciar la simulación haciendo click en el botón correspondiente y los robots ejecutarán los controladores seleccionados. Como no cargamos ninguna estructura personalizada ambos usarán la estructura base por defecto. 
+Ahora podemos iniciar la simulación haciendo click en el botón correspondiente y los robots ejecutarán los controladores seleccionados.
 
-**OPCIONAL:** Si quisiéramos personalizar la estructura del robot podemos hacer click en el botón de "Robot base", el cual nos abrirá una ventana de diálogo que nos dejará elegir un archivo `.json` generado por el [personalizador](#personalización-del-robot).
+Como no cargamos ninguna estructura personalizada ambos robots usarán la estructura base por defecto. Si en cambio quisiéramos personalizar la estructura del robot, antes de inicial la simulación podemos hacer click en el botón de "Robot base", el cual nos abrirá una ventana de diálogo que nos dejará elegir un archivo `.json` generado por el [personalizador](#personalización-del-robot).
 
 ## Videos
 
