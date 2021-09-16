@@ -23,15 +23,15 @@ Por defecto, el ambiente carga un controlador vacío y una estructura de base pa
 
 Para cargar un controlador propio debemos hacer click en alguno de los botones denominado "Sin controlador", luego de lo cual se nos presentará una ventana de diálogo en la cual podremos elegir un archivo `.py` de nuestro sistema.
 
-ACAACA screenshot de la ventana de diálogo
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo_loadcontroller.png)
 
 Una vez cargados los controladores, el panel de supervisor nos mostrará los botones actualizados con el nombre elegido para cada robot como se ve a continuación:
 
-ACAACA screenshot del supervisor con los controladores de ejemplo.
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo_play.png)
 
-Ahora podemos iniciar la simulación haciendo click en el botón correspondiente y los robots usarán una estructura por defecto. 
+Ahora podemos iniciar la simulación haciendo click en el botón correspondiente y los robots usarán la estructura base por defecto. 
 
-**OPCIONAL:** Si quisiéramos personalizar la estructura del robot podemos hacer click en el botón de "Robot base", el cual nos abrirá una ventana de diálogo que nos dejará elegir el archivo `.json` generado por el [personalizador](#personalización-del-robot).
+**OPCIONAL:** Si quisiéramos personalizar la estructura del robot podemos hacer click en el botón de "Robot base", el cual nos abrirá una ventana de diálogo que nos dejará elegir un archivo `.json` generado por el [personalizador](#personalización-del-robot).
 
 ## Videos
 
