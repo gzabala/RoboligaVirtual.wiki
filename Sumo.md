@@ -15,8 +15,6 @@ El panel de la izquierda, llamado "Control de la Simulación", nos permite carga
 
 **IMPORTANTE:** Si el panel de "Control de la simulación" no se muestra automáticamente igual podemos abrirlo manualmente siguiendo las instrucciones que se encuentran aquí: [Para mostrar el panel del supervisor](https://github.com/gzabala/RoboligaVirtual/wiki/Instalaci%C3%B3n#para-mostrar-el-panel-del-supervisor).
 
-![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/load_proto.png)
-
 En el panel de "Control de la simulación" podemos observar bajo los títulos "Robot Verde" y "Robot Rojo" los controladores y estructuras cargados para cada robot.
 
 Por defecto, el ambiente carga un controlador vacío y una estructura de base para ambos robots. Si iniciáramos la simulación con esta configuración los robots quedarán quietos en el _dohjo_ hasta que el supervisor declare el empate.
