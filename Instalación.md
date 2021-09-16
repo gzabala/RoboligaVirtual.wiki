@@ -7,7 +7,7 @@ Tanto para Rescate como para Sumo va a necesitar instalar el simulador Webots ve
 * [Editor de bloques](#editor-de-bloques-para-sumo)
 
 ## Instrucciones generales:
-1. Instalar [Webots R2021a](https://github.com/cyberbotics/webots/releases/tag/R2021a)
+1. Instalar [Webots R2021a](https://github.com/cyberbotics/webots/releases/tag/R2021a) (**IMPORTANTE**: en Linux NO instalar la versión de Snap)
 2. Instalar [Python 3.7](https://www.python.org/downloads/release/python-377/) o Python 3.8 en Linux.
 3. Descargar el [ambiente de simulación](https://github.com/gzabala/RoboligaVirtual/releases/latest) correspondiente a la competencia a la que desea participar.
 
