@@ -5,6 +5,34 @@
 
 # Tutoriales
 
+## Uso del entorno
+
+Una vez abierto el ambiente de simulación de Sumo deberíamos ver una imagen como la siguiente.
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/sumo.png)
+
+El panel de la izquierda, llamado "Control de la Simulación", nos permite cargar tanto los controladores como las estructuras de los robots, así como también iniciar, pausar, y detener la simulación.
+
+**IMPORTANTE:** Si el panel de "Control de la simulación" no se muestra automáticamente igual podemos abrirlo manualmente siguiendo las instrucciones que se pueden encontrar aquí: [Para mostrar el panel del supervisor](https://github.com/gzabala/RoboligaVirtual/wiki/Instalaci%C3%B3n#para-mostrar-el-panel-del-supervisor).
+
+![](https://github.com/gzabala/RoboligaVirtual/blob/master/imgs/load_proto.png)
+
+En el panel de "Control de la simulación" podemos observar bajo los títulos "Robot Verde" y "Robot Rojo" los controladores y estructuras cargados para cada robot.
+
+Por defecto, el ambiente carga un controlador vacío y una estructura de base para ambos robots. Si iniciáramos la simulación con esta configuración los robots quedarán quietos en el _dohjo_ hasta que el supervisor declare el empate.
+
+Para cargar un controlador propio debemos hacer click en alguno de los botones denominado "Sin controlador", luego de lo cual se nos presentará una ventana de diálogo en la cual podremos elegir un archivo `.py` de nuestro sistema.
+
+ACAACA screenshot de la ventana de diálogo
+
+Una vez cargados los controladores, el panel de supervisor nos mostrará los botones actualizados con el nombre elegido para cada robot como se ve a continuación:
+
+ACAACA screenshot del supervisor con los controladores de ejemplo.
+
+Ahora podemos iniciar la simulación haciendo click en el botón correspondiente y los robots usarán una estructura por defecto. 
+
+**OPCIONAL:** Si quisiéramos personalizar la estructura del robot podemos hacer click en el botón de "Robot base", el cual nos abrirá una ventana de diálogo que nos dejará elegir el archivo `.json` generado por el [personalizador](#personalización-del-robot).
+
 ## Videos
 
 **IMPORTANTE:** Los siguientes videos fueron grabados usando una versión anterior del ambiente de simulación y aunque algunos detalles de la interfaz fueron modificados, casi todas las indicaciones sirven para la versión actual.
