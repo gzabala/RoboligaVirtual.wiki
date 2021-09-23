@@ -1,7 +1,9 @@
 En esta página se encontrarán con toda la información y novedades sobre Rescate.
 
 **Recordar que hemos simplificado las reglas para la Roboliga de la siguiente manera:
+
 a) Sólo hay Area 1 (sin cuartos de tiles ni paredes curvas)
+
 b) No se otorgará puntaje adicional por envío de mapa.**
 
 **Reglamento**: [https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf](https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf)
