@@ -1,16 +1,21 @@
 En esta página se encontrarán con toda la información y novedades sobre Rescate.
 
+**Recordar que hemos simplificado las reglas para la Roboliga de la siguiente manera:
+a) Sólo hay Area 1 (sin cuartos de tiles ni paredes curvas)
+b) No se otorgará puntaje adicional por envío de mapa.**
 
+**Reglamento**: [https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf](https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf)
 
-**Lista de correo de Roboliga Virtual:** [https://groups.google.com/d/forum/roboliga-virtual](https://groups.google.com/d/forum/roboliga-virtual)
+_**Los siguientes son links muy importantes para adentrarse en la competencia:**_
 
-**Wiki Erebus:** [https://github.com/Shadow149/RescueMaze/wiki](https://github.com/Shadow149/RescueMaze/wiki)
+**Sitio oficial de Erebus (el simulador)**: [https://erebus.rcj.cloud/](https://erebus.rcj.cloud/)
 
-**Discord:** [https://discord.com/invite/6FJxZxk](https://discord.com/invite/6FJxZxk)
+**Repositorio de archivos y documentación**: [https://gitlab.com/rcj-rescue-tc/erebus/erebus](https://gitlab.com/rcj-rescue-tc/erebus/erebus)
 
-**Foro RCJ:** [https://junior.forum.robocup.org/](https://junior.forum.robocup.org/)
-Importante estar allí porque se mandarán las correcciones de los reglamentos por ese medio
+**Customizador de robots**: [https://robot.erebus.rcj.cloud/](https://robot.erebus.rcj.cloud/)	
 
-**Página web:** [https://rescue.rcj.cloud/index.html](https://rescue.rcj.cloud/index.html)
+**Generador de mapas (recordar NO activar Área 2 y 3)**: [https://osaka.rcj.cloud/service/](https://osaka.rcj.cloud/service/)
 
-**Versiones de Webots:** [https://github.com/cyberbotics/webots/releases](https://github.com/cyberbotics/webots/releases)
+**Documentación sobre el robot e-puck**: [https://cyberbotics.com/doc/guide/epuck](https://cyberbotics.com/doc/guide/epuck)
+
+**Documentación detallada sobre el uso de sensores y otros componentes**: [https://cyberbotics.com/doc/reference/nodes-and-api-functions](https://cyberbotics.com/doc/reference/nodes-and-api-functions)
