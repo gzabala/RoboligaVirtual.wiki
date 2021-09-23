@@ -1,14 +1,14 @@
 En esta página se encontrarán con toda la información y novedades sobre Rescate.
 
-**Recordar que hemos simplificado las reglas para la Roboliga de la siguiente manera:
+**Recordar que hemos simplificado las reglas para la Roboliga de la siguiente manera**:
 
-a) Sólo hay Area 1 (sin cuartos de tiles ni paredes curvas)
+_a) Sólo hay Area 1 (sin cuartos de tiles ni paredes curvas)_
 
-b) No se otorgará puntaje adicional por envío de mapa.**
+_b) No se otorgará puntaje adicional por envío de mapa._
 
 **Reglamento**: [https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf](https://github.com/gzabala/RoboligaVirtual/blob/master/2021_Reglas%20de%20Rescate.pdf)
 
-_**Los siguientes son links muy importantes para adentrarse en la competencia:**_
+<br><br>_**Los siguientes son links muy importantes para adentrarse en la competencia:**_
 
 **Sitio oficial de Erebus (el simulador)**: [https://erebus.rcj.cloud/](https://erebus.rcj.cloud/)
 
