@@ -1,6 +1,6 @@
 En esta página se encontrarán con toda la información y novedades sobre Rescate.
 
-**ANUNCIO DE COMPETENCIA DE DEMOSTRACION DE SEPTIEMBRE:** [https://junior.forum.robocup.org/t/call-for-participation-rescue-simulation-demonstration-competition/1619](https://junior.forum.robocup.org/t/call-for-participation-rescue-simulation-demonstration-competition/1619)
+
 
 **Lista de correo de Roboliga Virtual:** [https://groups.google.com/d/forum/roboliga-virtual](https://groups.google.com/d/forum/roboliga-virtual)
 
