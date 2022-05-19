@@ -33,11 +33,10 @@ Como no cargamos ninguna estructura personalizada ambos robots usarán la estruc
 
 ## Videos
 
-**IMPORTANTE:** Los siguientes videos fueron grabados usando una versión anterior del ambiente de simulación y aunque algunos detalles de la interfaz fueron modificados, casi todas las indicaciones sirven para la versión actual.
-
-1. [Preparando la cancha: Tutorial de instalación del software para jugar a Sumo Robótico](https://youtu.be/obUdufNzvwo)
-2. [Saliendo al ruedo: manejo del entorno de Sumo Robótico Virtual](https://youtu.be/Kk184zrsZRg)
-3. [¡A toda marcha!: nos lanzamos a programar nuestro robot](https://youtu.be/pzBKrO1nmA8)
+1. [Preparando la cancha: Tutorial de instalación del software para jugar a Sumo Robótico](https://youtu.be/wbqSfNl56QY)
+2. [Saliendo al ruedo: manejo del entorno de Sumo Robótico Virtual](https://youtu.be/xJhUrLIlzgg)
+3. [¡A toda marcha!: nos lanzamos a programar nuestro robot](https://youtu.be/pSYVhZYyVbU)
+4. [¡Dale tu toque personal al robot!: Modificando la estructura del robot](https://youtu.be/MVYOuuL-HMU)
 4. [Programación de Sumo Virtual con bloques](https://youtu.be/nmAYXZ3-Uag)
 
 # Personalización del robot
